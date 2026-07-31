@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>ARIP — Major Project Brief Report</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: "Times New Roman", Times, serif;
+      font-size: 12pt;
+      color: #000;
+      background: #fff;
+      padding: 0;
+    }
+
+    .page {
+      width: 210mm;
+      min-height: 297mm;
+      margin: 0 auto;
+      padding: 25mm 25mm 20mm 25mm;
+    }
+
+    .page-title {
+      text-align: center;
+      font-size: 14pt;
+      font-weight: bold;
+      text-decoration: underline;
+      margin-bottom: 22px;
+      letter-spacing: 0.5px;
+    }
+
+    .field-label {
+      font-weight: bold;
+      font-size: 12pt;
+      margin-bottom: 4px;
+      margin-top: 18px;
+    }
+
+    .field-value {
+      font-weight: bold;
+      font-size: 12pt;
+      text-align: justify;
+      margin-bottom: 6px;
+    }
+
+    .section-heading {
+      font-weight: bold;
+      font-size: 12pt;
+      margin-top: 20px;
+      margin-bottom: 8px;
+    }
+
+    .abstract-text {
+      font-size: 11.5pt;
+      text-align: justify;
+      line-height: 1.75;
+      margin-bottom: 0;
+    }
+
+    .abstract-text p {
+      text-indent: 30px;
+      margin-bottom: 10px;
+    }
+
+    .abstract-text p:first-child {
+      text-indent: 0;
+    }
+
+    .keywords-list {
+      margin-left: 28px;
+      margin-top: 4px;
+    }
+
+    .keywords-list li {
+      font-size: 11.5pt;
+      line-height: 1.8;
+      margin-bottom: 2px;
+    }
+
+    .divider {
+      border: none;
+      border-top: 1px solid #000;
+      margin: 16px 0;
+    }
+
+    @media print {
+      body { padding: 0; }
+      .page { margin: 0; width: 100%; }
+      .no-print { display: none; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- Print Button (hidden when printing) -->
+<div class="no-print" style="text-align:center; padding:16px; background:#1e293b;">
+  <button onclick="window.print()" style="background:#3b82f6; color:#fff; border:none; padding:10px 28px; border-radius:8px; font-size:15px; cursor:pointer; font-weight:600;">
+    🖨️ Print / Save as PDF
+  </button>
+</div>
+
+<div class="page">
+
+  <!-- Page Title -->
+  <div class="page-title">Major Project – Brief Report</div>
+
+  <!-- Project Title -->
+  <div class="field-label">Project Title:</div>
+  <div class="field-value">
+    ARIP — Autonomous Research Intelligence Platform: A Knowledge Graph-Driven
+    Framework for Automated Research Gap Detection and Novelty Assessment
+  </div>
+
+  <hr class="divider"/>
+
+  <!-- Abstract -->
+  <div class="section-heading">Abstract:</div>
+  <div class="abstract-text">
+    <p>The exponential growth of scientific literature across domains such as Artificial Intelligence,
+    Healthcare, Cybersecurity, and Climate Science has created an unprecedented challenge for researchers:
+    identifying genuine research gaps amidst millions of published works. Manual literature review is
+    not only time-intensive but also inherently subjective and incomplete. This project presents
+    <strong>ARIP — Autonomous Research Intelligence Platform</strong>, a novel, end-to-end intelligent
+    research assistant that automates the entire pipeline from literature ingestion to actionable
+    research proposal generation.</p>
+
+    <p>ARIP integrates four synergistic machine learning models: (1) <strong>SciBERT-based Named Entity
+    Recognition (NER)</strong> for extracting scientific entities — methods, datasets, metrics, and
+    limitations — from research abstracts; (2) <strong>DeBERTa-based Relation Extraction</strong> for
+    identifying semantic relationships between extracted entities; (3) <strong>GraphSAGE-powered Research
+    Gap Detection</strong>, which constructs a dynamic knowledge graph and predicts missing links
+    representing unexplored research directions; and (4) an <strong>XGBoost Novelty Predictor</strong>
+    that scores proposed research ideas across ten engineered features derived from semantic similarity,
+    graph centrality, domain saturation, and citation recency.</p>
+
+    <p>The platform fetches live papers in real time from five academic repositories — arXiv, Semantic
+    Scholar, IEEE CrossRef, PubMed, and CORE — ensuring currency and breadth of literature coverage
+    across 25 research domains. Through a responsive web interface, students and researchers can select
+    any research domain, receive categorised research gaps (application, methodology, dataset, evaluation,
+    efficiency, and cross-domain), and obtain complete, publication-ready project proposals with
+    objectives, methodology, novelty statements, and expected results — all within minutes.</p>
+
+    <p>Experimental evaluation demonstrates a mean accuracy of <strong>95–97%</strong> across all four
+    ML models with an average AUC-ROC of <strong>0.97</strong>, validated through 5-fold stratified
+    cross-validation. Comparative analysis across <strong>11 algorithms</strong> — spanning Basic
+    (Logistic Regression, Decision Tree, Naive Bayes, k-NN, SVM), Bagging (Bagging, Random Forest,
+    Extra Trees), and Boosting (AdaBoost, Gradient Boosting, XGBoost) categories — consistently
+    positions XGBoost as the top-performing classifier, justifying its selection as the proposed model.
+    ARIP addresses a critical need in academia: democratising access to rigorous, AI-assisted research
+    ideation for students who may lack the experience or resources to conduct exhaustive literature
+    surveys independently.</p>
+  </div>
+
+  <!-- Keywords -->
+  <div class="section-heading">Keywords:</div>
+  <ol class="keywords-list">
+    <li>Knowledge Graph</li>
+    <li>Research Gap Detection</li>
+    <li>Named Entity Recognition (SciBERT)</li>
+    <li>Graph Neural Networks (GraphSAGE)</li>
+    <li>XGBoost Novelty Scoring</li>
+    <li>Automated Research Proposal Generation</li>
+  </ol>
+
+</div>
+</body>
+</html>

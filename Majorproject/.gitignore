@@ -1,0 +1,47 @@
+# Node
+node_modules/
+frontend/.next/
+frontend/out/
+frontend/.vercel/
+npm-debug.log*
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.Python
+backend/.env
+backend/arip_dev.db
+backend/uploads/
+backend/ml/models/
+*.egg-info/
+dist/
+build/
+.eggs/
+venv/
+env/
+.venv/
+
+# Large files
+*.ipynb_checkpoints/
+ARIP_Colab_Final_executed.ipynb
+ARIP_Training_Evaluation_DONE.ipynb
+ARIP_Supervisor_Evaluation.ipynb
+ARIP_plots.zip
+arip_plots/
+
+# Mac
+.DS_Store
+.AppleDouble
+*.swp
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
+logs/
+backend/ml/
+arip_results/
+backend/uploads/
